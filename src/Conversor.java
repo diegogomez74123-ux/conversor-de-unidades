@@ -16,6 +16,8 @@ public class Conversor {
                 cantidad -> cantidad * 1.8 + 32));
         opciones.put("3", new Opcion("Kilogramos a libras", "kg", "lb",
                 cantidad -> cantidad / 0.45359237));
+        opciones.put("4", new Opcion("Centímetros a pulgadas", "cm", "in",
+                cantidad -> cantidad / 2.54));
         // Conversiones disponibles.
 
         try (Scanner entrada = new Scanner(System.in)) {
