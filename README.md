@@ -22,6 +22,8 @@ Selecciona una opción, introduce el valor con punto o coma decimal y pulsa 0 pa
 
 ## Integrante y roles
 
+**Integrante:** Diego Andrade Gomez.
+
 Entrega individual. Una sola persona asume la integración y las cuatro funciones de desarrollo. En esta modalidad quedan pendientes los requisitos de incorporar tres colaboradores, revisar y comentar el trabajo entre compañeros, aprobar cada Pull Request con otra cuenta y probar los cambios desde los clones de otros integrantes. Exigir una aprobación externa impediría completar el flujo individual.
 
 ## Evidencias
