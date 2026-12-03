@@ -14,6 +14,8 @@ public class Conversor {
                 cantidad -> cantidad / 1.609344));
         opciones.put("2", new Opcion("Celsius a Fahrenheit", "°C", "°F",
                 cantidad -> cantidad * 1.8 + 32));
+        opciones.put("3", new Opcion("Kilogramos a libras", "kg", "lb",
+                cantidad -> cantidad / 0.45359237));
         // Conversiones disponibles.
 
         try (Scanner entrada = new Scanner(System.in)) {
