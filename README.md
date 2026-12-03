@@ -26,4 +26,9 @@ Entrega individual. Una sola persona asume la integración y las cuatro funcione
 
 ## Evidencias
 
-El historial local conserva el commit inicial, los cuatro commits de funcionalidad y sus integraciones. Las evidencias de GitHub se incorporarán una vez verificada la asignación del ejercicio y el acceso de escritura al repositorio.
+- [PR #1 — `feature/km-a-millas`](https://github.com/diegogomez74123-ux/conversor-de-unidades/pull/1) · Merge `67ae2de`.
+- [PR #2 — `feature/celsius-fahrenheit`](https://github.com/diegogomez74123-ux/conversor-de-unidades/pull/2) · Merge `efa10fe`.
+- [PR #3 — `feature/kg-libras`](https://github.com/diegogomez74123-ux/conversor-de-unidades/pull/3) · Merge `443ebcb`.
+- [PR #4 — `feature/cm-pulgadas`](https://github.com/diegogomez74123-ux/conversor-de-unidades/pull/4) · Merge `16a184c`.
+
+Los cuatro Pull Requests se integraron en `main`. Las pruebas de consola cubren las cuatro conversiones, la coma decimal y las entradas inválidas.
