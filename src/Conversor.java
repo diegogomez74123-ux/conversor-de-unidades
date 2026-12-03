@@ -10,6 +10,8 @@ public class Conversor {
 
     public static void main(String[] args) {
         Map<String, Opcion> opciones = new LinkedHashMap<>();
+        opciones.put("1", new Opcion("Kilómetros a millas", "km", "mi",
+                cantidad -> cantidad / 1.609344));
         // Conversiones disponibles.
 
         try (Scanner entrada = new Scanner(System.in)) {
