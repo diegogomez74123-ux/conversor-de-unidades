@@ -12,6 +12,8 @@ public class Conversor {
         Map<String, Opcion> opciones = new LinkedHashMap<>();
         opciones.put("1", new Opcion("Kilómetros a millas", "km", "mi",
                 cantidad -> cantidad / 1.609344));
+        opciones.put("2", new Opcion("Celsius a Fahrenheit", "°C", "°F",
+                cantidad -> cantidad * 1.8 + 32));
         // Conversiones disponibles.
 
         try (Scanner entrada = new Scanner(System.in)) {
